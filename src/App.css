@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  }
+
+  .main-container {
+    background: linear-gradient(135deg, #74ebe5 0%, #899fd4 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+
+  .card {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    padding: 2.5rem 2rem;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+  }
+
+  .title {
+    color: #2c3e50;
+    margin-bottom: 1.5rem;
+    font-size: 1.8rem;
+  }
+
+  .search-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 1.5rem;
+  }
+
+  .input {
+    flex: 1;
+    min-width: 0;
+    padding: 12px 16px;
+    border: 2px solid #e0e0e0;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.2s ease;
+  }
+
+  .input:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 5px rgba(74, 144, 226, 0.3);
+  }
+
+  .button {
+    padding: 12px 20px;
+    background-color: #4a90e2;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+  }
+
+  .button:hover {
+    background-color: #357abd;
+  }
+
+  .button:disabled {
+    background-color: #a0c4ff;
+    cursor: not-allowed;
+  }
+
+  .error {
+    background-color: #ffe6e6;
+    color: #d8000c;
+    padding: 12px;
+    border-radius: 10px;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    border: 1px solid #ffb3b3;
+  }
+
+  .weather-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.7rem;
+    animation: fadeIn 0.4s ease-in-out;
+  }
+
+  .weather-icon {
+    font-size: 4.5rem;
+    margin-bottom: 0.5rem;
+    line-height: 1;
+  }
+
+  .weather-city {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 0.2rem;
+  }
+
+  .weather-temp {
+    font-size: 3.5rem;
+    font-weight: bold;
+    color: #1a202c;
+    margin-bottom: 0.2rem;
+  }
+
+  .weather-desc {
+    color: #718096;
+    font-size: 1.1rem;
+    font-weight: 500;
+  }
+
+  @keyframes fadeIn {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @media (max-width: 410px) {
+    .search-form {
+        flex-direction: column;
+    }
+
+    .input,
+    .button {
+        width: 100%;
+    }
+}
